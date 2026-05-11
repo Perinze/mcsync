@@ -1,0 +1,9 @@
+{
+  "entries": [
+    {
+      "name": "生存世界",
+      "save_path": "~/AppData/Roaming/.minecraft/saves/MyWorld",
+      "sync_dir": "/mnt/nas/minecraft/MyWorld"
+    }
+  ]
+}
